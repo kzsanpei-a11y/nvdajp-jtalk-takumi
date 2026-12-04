@@ -1,6 +1,6 @@
 # nvdajp-jtalk-takumi
 
-NVDA日本語版のJTalkアドオンに、フリーの男性音声「Takumi」を追加したビルドです。
+NVDA日本語版のJTalkアドオンに、フリーの男性音声「Takumi」（4種）と既存音声「Mei」の感情音声（4種）の計8音声を追加したカスタムビルドです。
 
 公式の `nvdajp-jtalk-2026.3.1jp` アドオンを土台に、音声を8つ追加しました。既存の声とデフォルト設定は変更していません。
 
@@ -24,6 +24,7 @@ NVDA日本語版のJTalkアドオンに、フリーの男性音声「Takumi」�
 1. 次のリンク（Googleドライブ）から `nvdajp-jtalk-2026.3.1jp-takumi-mei.nvda-addon` をダウンロードします。
 
 https://drive.google.com/file/d/17oSkjH4ddbhkHyrBA7dLf6QsORut_iCO/view
+
 2. NVDAのアドオンストア、または「ツール」→「アドオンをインストール」から、そのファイルを開いてインストールします。
 3. NVDAの設定で音声合成エンジンにJTalkを選び、声の一覧から takumi 系の声を選びます。
 
@@ -40,8 +41,8 @@ https://drive.google.com/file/d/17oSkjH4ddbhkHyrBA7dLf6QsORut_iCO/view
 
 ## 変更点
 
-詳しくは [CHANGES.md](CHANGES.md) をご覧ください。
+詳しくは [CHANGES.md](CHANGES.md) と [RELEASE_NOTES.md](RELEASE_NOTES.md) をご覧ください。
 
 ## 作者
 
-星野和寿（つどいグループ）
+星野和寿 (Kazuhisa Hoshino / kzsanpei-a11y)／つどいグループ
