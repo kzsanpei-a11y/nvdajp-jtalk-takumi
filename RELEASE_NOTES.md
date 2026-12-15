@@ -1,6 +1,6 @@
 # リリースノート
 
-本ドキュメントは、NVDA日本語版向けOpen JTalkアドオンの改変版のリリースノートです。最新の成果物は `nvdajp-jtalk-2026.3.1jp.1-takumi-mei-normalized.nvda-addon` です（初回リリース時のファイル名は `nvdajp-jtalk-2026.3.1jp-takumi-mei.nvda-addon` でした）。
+本ドキュメントは、NVDA日本語版向けOpen JTalkアドオンの改変版のリリースノートです。本ビルドはNVDA日本語チームおよびNV Accessの公式リリースではない、非公式・派生ビルドです。最新の成果物は `nvdajp-jtalk-2026.3.1jp.1-takumi-mei-normalized.nvda-addon` です（初回リリース時のファイル名は `nvdajp-jtalk-2026.3.1jp-takumi-mei.nvda-addon` でした）。
 
 ## 更新（2026-12-15）：音量ノーマライズ版
 
@@ -57,10 +57,16 @@
 ## ライセンスとクレジット
 
 - **NVDA日本語版およびJTalkアドオン（土台部分）**
-  - GNU General Public License (GPL)
-- **追加音声（Takumi および Mei）**
+  - GNU General Public License version 2 (GPL v2)。本文は [LICENSE](LICENSE)、適用範囲は [NOTICE.md](NOTICE.md) をご覧ください。
+- **追加音声（Takumi および Mei感情音声）**
   - 名古屋工業大学（MMDAgentプロジェクトチーム）の著作物です。
   - ライセンス：Creative Commons Attribution 3.0 Unported (CC BY 3.0)
-  - HTS Voice "Takumi": Copyright (c) 2011-2015 Nagoya Institute of Technology
-  - HTS Voice "Mei": Copyright (c) 2009-2018 Nagoya Institute of Technology
+  - HTS Voice "Takumi": Copyright (c) 2017-2018 Nagoya Institute of Technology
+  - HTS Voice "Mei"（感情音声）: Copyright (c) 2009-2018 Nagoya Institute of Technology
   - パッケージ内およびリポジトリ内に `CREDIT-takumi.txt`、`CREDIT-mei-emotions.txt`、および各音声に付属の `COPYRIGHT.txt`、`README.txt` を収録しています。
+- **既存音声**
+  - V1 m001: Copyright (c) 2003-2012 Nagoya Institute of Technology および 2003-2008 Tokyo Institute of Technology（CC BY 3.0）
+  - V2 mei（通常）: Copyright (c) 2009-2015 Nagoya Institute of Technology（CC BY 3.0）
+  - V3 lite: Copyright (c) 2003-2010 Nagoya Institute of Technology および 2003-2008 Tokyo Institute of Technology（CC BY 3.0）
+  - V4 tohoku-f01: Copyright (c) 2015 Intelligent Communication Network (Ito-Nose) Laboratory, Tohoku University（CC BY 4.0）
+  - 全構成要素の詳細は [NOTICE.md](NOTICE.md) をご覧ください。
