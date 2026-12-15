@@ -6,7 +6,7 @@ NVDA日本語版のJTalkアドオンに、フリーの男性音声「Takumi」�
 
 ## English summary
 
-Unofficial derivative build of the NVDA Japanese JTalk add-on. It adds four Takumi voices and four Mei emotion voices to the official four voices (12 voices in total), and normalizes the loudness of all 12 voices based on measurements (target -20.0 LUFS, true-peak ceiling -2.0 dBTP). This is not an official release of the NVDA Japanese team or NV Access. The manifest name is the same as the official add-on (`nvdajp_jtalk`), so installing it replaces the official add-on. The normalized build has not yet been verified on a real device. Feedback is welcome via GitHub Issues.
+Unofficial derivative build of the NVDA Japanese JTalk add-on. It adds four Takumi voices and four Mei emotion voices to the official four voices (12 voices in total), and normalizes the loudness of all 12 voices based on measurements (target -20.0 LUFS, true-peak ceiling -2.0 dBTP). This is not an official release of the NVDA Japanese team or NV Access. The manifest name is the same as the official add-on (`nvdajp_jtalk`), so installing it replaces the official add-on. In the normalized build, the four Takumi voices (V5-V8) have been verified on the developer's real device (2026-12-15, no audio abnormality); the other voices (V1-V4 and the Mei emotion voices V9-V12) have not yet been verified on a real device in this build. Feedback is welcome via GitHub Issues.
 
 公式の `nvdajp-jtalk-2026.3.1jp` アドオンを土台に、音声を8つ追加しました。2026-12-15の更新で、全12声の音量を測定して揃えるノーマライズを行いました（既存の声V1〜V4の音量も調整しています。デフォルトの声はV4のままです（V4の音量自体は少し小さくなります））。
 
@@ -25,10 +25,10 @@ Unofficial derivative build of the NVDA Japanese JTalk add-on. It adds four Taku
 
 既存の声（V1: m001、V2: mei、V3: lite、V4: tohoku-f01）もそのまま残ります。デフォルトはV4（tohoku-f01）のままです。
 
-## 対応環境と未検証事項
+## 対応環境と検証状況
 
 - 対象はNVDA日本語版（Windows）です。土台は公式の `nvdajp-jtalk-2026.3.1jp` アドオンです。
-- 2026-12-15のノーマライズ版は実機未確認です（ゲインが効くか、声切替で音量が残留しないか、聴感バランス）。試用は自己責任でお願いします。
+- 2026-12-15のノーマライズ版は、Takumi全4種（V5〜V8）について開発者の実機で確認済みです（2026-12-15確認、音の異常なし）。既存声V1〜V4とMei感情音声V9〜V12は、この版では実機未確認です（ゲインが効くか、声切替で音量が残留しないか、聴感バランス）。試用は自己責任でお願いします。
 - 公式アドオンを置き換える形になるため、試す前に公式版の入手先を確認しておくことをおすすめします。
 
 ## ダウンロードとインストール
@@ -44,8 +44,8 @@ https://github.com/kzsanpei-a11y/nvdajp-jtalk-takumi/releases/tag/v2026.3.1jp.1
 
 ## 動作確認の状況
 
-- takumi 全4種（V5〜V8）と mei の感情4種（V9〜V12）は、作者の実機環境（NVDA日本語版ポータブル版）で動作を確認しています。動作は軽快です。
-- 2026-12-15のノーマライズ版は、同一文を全12声で合成してラウドネスを測定し、声ごとの音量を調整したものです。追加声は従来より約6.5〜11.1 LU大きくなり、V1は約1.5 LU大きくなります。V2・V3・V4は1.2〜2.7 LU小さくなります（V2・V3は従来版で起きていたクリッピングの解消のためです）。実機での確認（ゲインが効くか、声切替で音量が残留しないか、聴感バランス）はこれからです。声を切り替えた際、音量バランスがおかしくなる場合は報告をお願いします。
+- takumi 全4種（V5〜V8）と mei の感情4種（V9〜V12）は、ノーマライズ前の初回版で、作者の実機環境（NVDA日本語版ポータブル版）で動作を確認しています（2026-11-16）。動作は軽快です。
+- 2026-12-15のノーマライズ版は、同一文を全12声で合成してラウドネスを測定し、声ごとの音量を調整したものです。追加声は従来より約6.5〜11.1 LU大きくなり、V1は約1.5 LU大きくなります。V2・V3・V4は1.2〜2.7 LU小さくなります（V2・V3は従来版で起きていたクリッピングの解消のためです）。このノーマライズ版については、Takumi全4種（V5〜V8）を開発者の実機で確認済みです（2026-12-15確認、音の異常なし）。既存声V1〜V4とMei感情音声V9〜V12の実機確認（ゲインが効くか、声切替で音量が残留しないか、聴感バランス）はこれからです。声を切り替えた際、音量バランスがおかしくなる場合は報告をお願いします。
 - 英語音声SLTも実験的に組み込んで試しましたが、実機では超高速の喋りと「バリバリ」という雑音になるだけで音声として成立しなかったため、公開版には含めていません。英語のラベルで学習された音声を日本語のラベルで駆動することの限界とみられます。
 
 ## フィードバック
